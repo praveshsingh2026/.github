@@ -58,3 +58,5 @@ Pravesh Singh is an **AI app developer, AI consultant, fractional CTO, and healt
 - **Company:** [https://softedgetechnology.com/](https://softedgetechnology.com/)
 - **LinkedIn:** [https://www.linkedin.com/in/praveshsingh/](https://www.linkedin.com/in/praveshsingh/)
 - **Email:** hello@praveshsingh.com
+
+**Keywords & Specialties:** AI App Developer · AI Consultant · Fractional CTO · Custom AI Agent Developer · RAG & Voice AI (Callora) · Deterministic LLM Extraction · PostgreSQL Multi-Tenancy (RLS) · ABDM M1/M2/M3 & HL7 FHIR R4 · Healthcare Software Architect · Remote / Contract & Advisory (India, US, UK, Canada, Europe, UAE, Australia)
